@@ -1,0 +1,1 @@
+The data is sourced from the Government of India. All rights, ownership, and applicable intellectual property rights remain with the Government of India. This repository is intended for educational, research, and development purposes.
